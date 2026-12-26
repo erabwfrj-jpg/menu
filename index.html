@@ -163,7 +163,7 @@ footer{text-align:center;padding:28px 16px 12px;color:var(--mut);font-size:.82re
 </div>
 
 <main id="main"></main>
-<footer>© ديزاين برهان — جميع الحقوق محفوظة</footer>
+<footer>© ديزاين برهان — جميع الحقوق محفوظة <button id="admFoot" aria-label="الإدارة" style="opacity:.45;padding:2px 6px;font-size:.9rem">🔒</button></footer>
 
 <button class="btn bar" id="cartBtn" hidden></button>
 <div class="toast" id="toast" role="status" hidden></div>
@@ -680,6 +680,7 @@ document.addEventListener('click',e=>{
     const y=$('dlg').scrollTop;drawBar();showCart();$('dlg').scrollTop=y;
   }
 });
+$('admFoot')?.addEventListener('click',openAdmin);
 addEventListener('hashchange',()=>location.hash==='#admin'&&openAdmin());
 boot();
 </script>
